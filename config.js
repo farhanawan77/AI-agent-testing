@@ -11,6 +11,8 @@ module.exports = {
     },
     features: {
         authentication: true,
-        logging: true
+        logging: true,
+        jwtSecret: 'super-secret-key-2024',
+        sessionTimeout: 3600
     }
 };
