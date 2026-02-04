@@ -11,6 +11,9 @@ module.exports = {
     },
     features: {
         authentication: true,
-        logging: true
+        logging: true,
+        dashboard: true,
+        analytics: true,
+        theme: 'dark'
     }
 };

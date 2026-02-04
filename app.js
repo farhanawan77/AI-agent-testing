@@ -9,13 +9,21 @@ const HOST = 'localhost';
 // Middleware
 app.use(express.json());
 
-// Routes
+// Dashboard Routes
 app.get('/', (req, res) => {
-    res.send('Welcome to AI Agent Testing App');
+    res.send('Welcome to AI Agent Testing App - Dashboard Interface');
+});
+
+app.get('/api/dashboard', (req, res) => {
+    res.json({
+        widgets: ['analytics', 'reports', 'user-stats'],
+        layout: 'grid',
+        theme: 'dark'
+    });
 });
 
 app.get('/api/status', (req, res) => {
-    res.json({ status: 'running', version: '1.0.0' });
+    res.json({ status: 'running', version: '1.0.0', dashboard: 'enabled' });
 });
 
 // Start Server
