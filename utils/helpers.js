@@ -1,10 +1,11 @@
-// Utility Helper Functions
+// Utility Helper Functions - API v2
 function formatResponse(data, message = 'Success') {
     return {
         success: true,
         message: message,
         data: data,
-        timestamp: new Date().toISOString()
+        timestamp: new Date().toISOString(),
+        apiVersion: '2.0.0'
     };
 }
 
